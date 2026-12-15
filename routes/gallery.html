@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="body">
+    <div id="dynamic-nav" class="top-nav"></div>
+
+    <div class="container-wrapper">
+        <header class="archive-header">
+            <span style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--text-muted);">Gallery</span>
+        </header>
+        <main class="gallery-grid" id="galleryContainer"></main>
+    </div>
+
+    <div id="imageModal" class="image-modal" onclick="closeModal(event)">
+        <div class="modal-wrapper">
+            <button id="prevBtn" class="modal-nav-btn" onclick="changeSlide(-1, event)">❮</button>
+            <img id="modalImg" src="" alt="Full Size">
+            <button id="nextBtn" class="modal-nav-btn" onclick="changeSlide(1, event)">❯</button>
+        </div>
+    </div>
+    <script>
+        const GALLERY_DATA = [
+            {
+            ids: [
+                "1TaoXVddE91IcHJsmM95BBvr7TNOaNA9z",
+                "1bifTFPUC8uzzwJcAfco-jAcC1k9PIU2Q",
+                "1Fi6Wqt3daQ-qeGTVpkTAzZoQskdH55Wh",
+                "14wJEqcoBTXh_T83NCe6v-YTLg6P39m3j"
+            ],
+            description: "Learning with Director, IIT Hyderabad"
+            },
+            { 
+                ids: [
+                    "1W17eEk0uZA36RgJ6Gc-AAddNgmn6uGAS",
+                    "1wq0JSOlEma6cVCFHSXXHJv1ESPjsoFyM",
+                    "1oUYJeVoYhtMn_M69fuK11pTIKRwTMOey"
+                ], 
+                description: "CTO with TRDDC (TCS Research) team."
+            },
+            { 
+                ids: [
+                    "1_VoevVg_Go4VyV_xGxQA0muZ3CSUoDFm",
+                    "1wfs5Y9l5RVVw2W4QMnz7WXFBpAeqCdzE",
+                    "1rUZlvC4WA6wPdQNyGOzNq1EAcfATdPbq",
+                    "1793G3ZqXiguboLlqNA4YxSnooLEUFO2t"
+                ], 
+                description: "Jadavpur University Convocation."
+            },
+            { 
+                ids: [
+                    "1y7XDyn1LV7GCn-SwGugI0TT7th1-SdBH"
+                ], 
+                description: "QR" 
+            },
+        ];
+    </script>
+    <footer class="copyright-corner">
+        <img class="footer-ico" src="../assets/favicon.ico" alt="Site Icon" width="16" height="16">
+        <span>© 2026 Copyright Holder. All rights reserved.</span>
+    </footer>
+    <script src="../script.js"></script>
+</body>
+</html>
+
